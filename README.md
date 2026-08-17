@@ -6,6 +6,13 @@ Built as an industry-standard, production-ready full-stack application and final
 
 ---
 
+About Me
+
+Name: Shreyanshi Updhyay
+I am a passionate computer science student interested in software development, artificial intelligence, and machine learning. I developed this projec to explore how NLP and AI techniques can be used to automate resume screening and candidate ranking. Through this project, I aimed to build a practical solution that reduces manual screening effort and helps recruiters identify suitable candidates more efficiently.
+
+---
+
 ## 📌 Project Overview & Abstract
 
 Recruiters and talent acquisition teams receive hundreds of resumes per job opening. Manual screening is time-consuming, prone to human fatigue, and subjective. **SmartHire NLP** automates the end-to-end recruitment screening pipeline:
