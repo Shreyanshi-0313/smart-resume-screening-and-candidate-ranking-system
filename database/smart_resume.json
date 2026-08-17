@@ -1,0 +1,1469 @@
+{
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Python Developer",
+      "company": "TechPulse Solutions",
+      "required_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Docker",
+        "REST API"
+      ],
+      "experience": 2,
+      "description": "We are seeking a talented Python Developer to join our backend engineering team. The ideal candidate will build scalable REST APIs with Python and Flask, manage relational SQL databases (PostgreSQL/MySQL), and collaborate using Git. Experience with Docker containerization and AWS cloud deployment is a strong plus.",
+      "created_at": "2026-08-11T11:37:14.362Z"
+    },
+    {
+      "id": "job-2",
+      "title": "Full Stack React & Node Developer",
+      "company": "CloudSphere Innovations",
+      "required_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_skills": [
+        "TypeScript",
+        "Docker",
+        "Tailwind CSS"
+      ],
+      "experience": 3,
+      "description": "Looking for a passionate Full Stack Developer with strong frontend capabilities in React and backend development in Node.js/Express. Responsibilities include building responsive user interfaces, designing RESTful APIs, optimizing MongoDB queries, and ensuring seamless CI/CD integration.",
+      "created_at": "2026-08-13T11:37:14.362Z"
+    },
+    {
+      "id": "job-3",
+      "title": "Machine Learning / AI Engineer",
+      "company": "DataMind AI Labs",
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Deep Learning",
+        "PyTorch",
+        "Docker",
+        "NLP"
+      ],
+      "experience": 2,
+      "description": "We are looking for an AI/ML Engineer to develop predictive models and natural language processing pipelines. You will utilize Python, Scikit-learn, TensorFlow, and PyTorch to preprocess data, train neural networks, and deploy machine learning models in production.",
+      "created_at": "2026-08-15T11:37:14.362Z"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand-1786881073490-966",
+      "name": "Priya Singh",
+      "email": "priya@example.com",
+      "phone": "9988776655",
+      "education": "me: Priya Singh | Phone: 9988776655 | Email: priya@example",
+      "experience": 2,
+      "skills": [
+        "Java",
+        "Spring",
+        "Spring Boot",
+        "Microservices"
+      ],
+      "resume_filename": "my_resume_final_v2.docx",
+      "resume_text": "Name: Priya Singh | Phone: 9988776655 | Email: priya@example.com\nSoftware Engineer with experience in Java, Spring Boot, Microservices",
+      "created_at": "2026-08-16T11:51:13.490Z"
+    },
+    {
+      "id": "cand-1786881073479-617",
+      "name": "Chandan Sharma",
+      "email": "chandan916169@gmail.com",
+      "phone": "9876543210",
+      "education": "B.Tech in Computer Science",
+      "experience": 3,
+      "skills": [
+        "Python",
+        "React",
+        "Node.js",
+        "SQL"
+      ],
+      "resume_filename": "scan_doc_991823.pdf",
+      "resume_text": "CURRICULUM VITAE\n\nCHANDAN SHARMA\nEmail: chandan916169@gmail.com | Phone: 9876543210\nFull Stack Developer with 3 years experience in React, Node.js, Python, SQL",
+      "created_at": "2026-08-16T11:51:13.479Z"
+    },
+    {
+      "id": "cand-1786880820299-972",
+      "name": "Isha (1)",
+      "email": "ishasri.29@gmail.com",
+      "phone": "+91-6391417585",
+      "education": "B.Tech student with a strong foundation in Artificial Intelligence",
+      "experience": 1.5,
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "MongoDB",
+        "GitHub",
+        "Machine Learning",
+        "Pandas",
+        "NumPy",
+        "Data analysis",
+        "Matplotlib",
+        "Oop",
+        "Data structures"
+      ],
+      "resume_filename": "ISHA (1).pdf",
+      "resume_text": "ISHA SRIVASTAVA Lucknow, India   —   +91-6391417585   —   ishasri.29@gmail.com   —   LinkedIn   —   GitHub OBJECTIVE Motivated 3rd year B.Tech student with a strong foundation in Artificial Intelligence, Full-Stack Development, and Computer Networks.   Passionate about building scalable solutions using modern technologies.   Seeking an internship to apply technical skills and gain real-world industry experience. EDUCATION B.Tech in Computer Science (Artificial Intelligence and Machine Learning) Goel Institute of Technology and Management- Dr.APJ Abdul Kalam Technical University   2023 – 2027 CGPA: 7.45 SKILLS & CERTIFICATIONS Programming:   Python, Java, C++, JavaScript Web Development:   HTML, CSS, JavaScript, Node.js Tools & Platforms:   Google Colab, Lucidchart, Jupyter Notebook, VS Code, Cisco Packet Tracer Libraries:   NumPy, Pandas, Matplotlib Database:   MongoDB, MySQL Core Concepts:   Data Structures, DBMS, Computer Networks, Machine Learning, Data Analysis, Supervised Learning, OOP Certifications:   Introduction to Artificial Intelligence, Machine Learning Basics Soft Skills:   Problem Solving, Analytical Thinking, Teamwork, Communication PROJECTS Food Delivery Website •   Developed a full-stack food ordering platform using Node.js, Express, and MongoDB •   Implemented user authentication, cart system, and order management •   Designed a responsive UI for seamless user experience •   Optimized database queries to improve application performance Food Recipe Recommendation System •   Built a recommendation system using Python and Machine Learning •   Suggested recipes based on user preferences and ingredients •   Applied basic ML techniques and data filtering for personalization •   Tested and evaluated the model on sample datasets Network Design & Simulation •   Designed and simulated a scalable network topology •   Used Cisco Packet Tracer for configuration and testing •   Configured IP addressing, subnetting, and routing protocols •   Performed troubleshooting and implemented basic security measures Student Performance Prediction •   Developed a predictive model using machine learning techniques •   Used Python and Google Colab for preprocessing, training, and evaluation •   Implemented Linear Regression for prediction and insights •   Improved skills in data analysis, visualization, and model optimization ACHIEVEMENTS & ACTIVITIES •   Participated in technical group discussions organized by Ignitors Club •   Collaborated with peers in academic and technical activities •   Participated in hackathons and competitive coding events •   Engaged in entrepreneurship and innovation programs •   Built multiple AI/ML mini-projects to enhance practical knowledge •   Practiced programming and problem-solving using Python ADDITIONAL INFORMATION\nInterests:   Learning New Technologies, Music, Dancing, Chess, Fitness & Yoga",
+      "created_at": "2026-08-16T11:47:00.299Z"
+    },
+    {
+      "id": "cand-1786880700445-641",
+      "name": "CHANDAN SHARMA",
+      "email": "chandan@example.com",
+      "phone": "9876543210",
+      "education": "B.Tech Computer Science",
+      "experience": 3,
+      "skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Docker",
+        "Git"
+      ],
+      "resume_filename": "Chandan_Sharma_Resume.pdf",
+      "resume_text": "CHANDAN SHARMA\nEmail: chandan@example.com | Phone: 9876543210\nPython Developer with 3 years experience in Python, Flask, SQL, Docker, Git\nEducation: B.Tech Computer Science",
+      "created_at": "2026-08-16T11:45:00.445Z"
+    },
+    {
+      "id": "cand-1786880360403-84",
+      "name": "GOEL INSTITUTE OF TECHNOLOGY AND",
+      "email": "goel.institute.of.technology.and@example.com",
+      "phone": "2403600100025",
+      "education": "MENT",
+      "experience": 2,
+      "skills": [],
+      "resume_filename": "ALOK.pdf",
+      "resume_text": "GOEL INSTITUTE OF TECHNOLOGY AND\nMANAGEMENT\nFaizabad Road, Near Indira Canal, Lucknow – 226028\n(Affiliation and Approval)\nAICTE, MHRD, New Delhi\nDr. A.P.J. Abdul Kalam Technical University, Lucknow\nBACHELOR OF TECHNOLOGY\nIN\nCOMPUTER SCIENCE & ENGINEERING\nLAB MANUAL\nCYBER SECURITY WORKSHOP\n(BCS 453)\nSUBMITTED BY: \tSUBMITTED TO:\nNAME:ALOK PRADHAN \tSARITA MAURYA\nRoll NO. 2403600100025 \t(ASSITANT PROFESSOR)\nBRANCH: CSE\n\n-- 1 of 1 --\n\n",
+      "created_at": "2026-08-16T11:39:20.403Z"
+    },
+    {
+      "id": "cand-1",
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@example.com",
+      "phone": "+91 98765 43210",
+      "education": "B.Tech in Computer Science, NIT Trichy",
+      "experience": 3.2,
+      "skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git",
+        "Docker",
+        "PostgreSQL",
+        "REST API",
+        "Linux"
+      ],
+      "resume_filename": "Rahul_Sharma_Resume.pdf",
+      "resume_text": "RAHUL SHARMA\nEmail: rahul.sharma@example.com | Phone: +91 98765 43210 | Bangalore, India\nLinkedIn: linkedin.com/in/rahulsharma-dev | GitHub: github.com/rahulsharma\n\nSUMMARY\nResults-driven Backend Python Developer with 3.2 years of experience building secure RESTful microservices and web APIs using Python, Flask, and PostgreSQL. Proven track record in optimizing database queries, implementing automated CI/CD with Git, and containerizing services using Docker.\n\nEXPERIENCE\nSoftware Engineer - NexaTech Solutions (2022 - Present | 3+ years)\n• Architected scalable web services and backend APIs using Python and Flask framework.\n• Designed relational database schemas in PostgreSQL and MySQL, improving query performance by 35%.\n• Integrated Git version control, postman API testing, and deployed microservices inside Docker containers.\n• Collaborated in an Agile Scrum team to deliver high-availability customer portals.\n\nTECHNICAL SKILLS\n• Programming Languages: Python, JavaScript, SQL, C++\n• Frameworks & Tools: Flask, REST API, Git, Docker, PostgreSQL, MySQL, Linux, Postman\n• Methodologies: Agile, Object Oriented Programming, System Design\n\nEDUCATION\n• B.Tech in Computer Science and Engineering - National Institute of Technology (2018 - 2022) | CGPA: 8.7/10\n\nPROJECTS\n• Inventory Management REST Service: Built Flask web API connected to PostgreSQL with authentication.\n• Automated Log Parser: Python script processing server logs with regular expressions.",
+      "created_at": "2026-08-12T11:37:14.362Z"
+    },
+    {
+      "id": "cand-2",
+      "name": "Priya Singh",
+      "email": "priya.singh@example.com",
+      "phone": "+91 98112 34567",
+      "education": "B.E. in Information Technology, Pune University",
+      "experience": 2.5,
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git",
+        "REST API",
+        "MySQL",
+        "HTML",
+        "CSS"
+      ],
+      "resume_filename": "Priya_Singh_Resume.pdf",
+      "resume_text": "PRIYA SINGH\nEmail: priya.singh@example.com | Phone: +91 98112 34567 | Pune, India\n\nOBJECTIVE\nMotivated Software Developer with 2.5 years of industry experience in Python web development, Django backend, SQL databases, and Git collaboration.\n\nPROFESSIONAL EXPERIENCE\nAssociate Python Developer - Apex InfoSystems (2023 - Present)\n• Developed web applications using Python, Django, and MySQL database backends.\n• Built RESTful API endpoints and integrated responsive frontend interfaces.\n• Managed repository branches and release workflows using Git and GitHub.\n\nSKILLS\n• Python, Django, SQL, MySQL, Git, REST API, HTML, CSS, JavaScript\n\nEDUCATION\n• B.E. in Information Technology, Savitribai Phule Pune University (2019 - 2023)",
+      "created_at": "2026-08-12T11:37:14.362Z"
+    },
+    {
+      "id": "cand-3",
+      "name": "Neha Verma",
+      "email": "neha.verma@example.com",
+      "phone": "+91 99223 88990",
+      "education": "B.Tech in Computer Engineering, Delhi Technological University",
+      "experience": 2,
+      "skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "AWS",
+        "Pandas",
+        "Git",
+        "Docker"
+      ],
+      "resume_filename": "Neha_Verma_Resume.pdf",
+      "resume_text": "NEHA VERMA\nEmail: neha.verma@example.com | Phone: +91 99223 88990 | New Delhi, India\n\nPROFESSIONAL SUMMARY\nPython Developer with 2 years of experience developing cloud-native web backends with Python, Flask, SQL, and AWS services. Passionate about automated testing and containerization.\n\nEXPERIENCE\nPython Backend Engineer - CloudPeak Technologies (2023 - Present | 2 years)\n• Implemented Flask microservices and serverless endpoints deployed on AWS EC2 and S3.\n• Queried and structured data using SQL databases and Pandas data manipulation.\n• Managed containerized environments with Docker and maintained version control in Git.\n\nSKILLS\n• Languages & Frameworks: Python, Flask, SQL, AWS, Docker, Git, Pandas\n\nEDUCATION\n• B.Tech in Computer Engineering - DTU Delhi (2019 - 2023)",
+      "created_at": "2026-08-13T11:37:14.362Z"
+    },
+    {
+      "id": "cand-4",
+      "name": "Amit Kumar",
+      "email": "amit.kumar@example.com",
+      "phone": "+91 97654 12345",
+      "education": "Master of Computer Applications (MCA), BIT Mesra",
+      "experience": 4,
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "MySQL",
+        "Git",
+        "Microservices",
+        "REST API"
+      ],
+      "resume_filename": "Amit_Kumar_Resume.pdf",
+      "resume_text": "AMIT KUMAR\nEmail: amit.kumar@example.com | Phone: +91 97654 12345 | Hyderabad, India\n\nSUMMARY\nSenior Java Developer with 4 years of experience in enterprise application development using Java, Spring Boot, SQL, and Microservices architecture.\n\nEXPERIENCE\nJava Backend Developer - Infospectrum Corp (2021 - Present | 4 years)\n• Built enterprise-grade REST APIs in Java with Spring Boot.\n• Designed SQL database queries in MySQL and Oracle.\n• Managed CI/CD and repository branching with Git.\n\nSKILLS\n• Java, Spring Boot, SQL, MySQL, Git, REST API, Microservices\n\nEDUCATION\n• MCA (Master of Computer Applications) - BIT Mesra (2018 - 2021)",
+      "created_at": "2026-08-13T11:37:14.362Z"
+    },
+    {
+      "id": "cand-5",
+      "name": "Vikram Joshi",
+      "email": "vikram.joshi@example.com",
+      "phone": "+91 98450 77661",
+      "education": "B.Tech in Information Science, RVCE Bangalore",
+      "experience": 3.5,
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "REST API",
+        "Tailwind CSS",
+        "Docker",
+        "Git"
+      ],
+      "resume_filename": "Vikram_Joshi_Resume.pdf",
+      "resume_text": "VIKRAM JOSHI\nEmail: vikram.joshi@example.com | Phone: +91 98450 77661 | Bangalore, India\n\nPROFILE\nFull Stack JavaScript/TypeScript Engineer with 3.5 years of experience delivering high-impact web applications using React, Node.js, Express, MongoDB, and Tailwind CSS.\n\nEXPERIENCE\nFull Stack Developer - HyperScale Web (2022 - Present | 3.5 years)\n• Built single-page web applications with React, TypeScript, and Tailwind CSS.\n• Developed REST APIs with Node.js, Express, and MongoDB.\n• Deployed microservices using Docker containers and monitored with Git CI/CD.\n\nSKILLS\n• React, Node.js, JavaScript, TypeScript, MongoDB, REST API, Express, Docker, Tailwind CSS, Git\n\nEDUCATION\n• B.Tech Information Science - RV College of Engineering (2018 - 2022)",
+      "created_at": "2026-08-14T11:37:14.362Z"
+    },
+    {
+      "id": "cand-6",
+      "name": "Ananya Patel",
+      "email": "ananya.patel@example.com",
+      "phone": "+91 99881 22334",
+      "education": "M.Tech in Artificial Intelligence, IIT Bombay",
+      "experience": 2.8,
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "NLP",
+        "Docker"
+      ],
+      "resume_filename": "Ananya_Patel_Resume.pdf",
+      "resume_text": "ANANYA PATEL\nEmail: ananya.patel@example.com | Phone: +91 99881 22334 | Mumbai, India\n\nSUMMARY\nAI/ML Engineer with 2.8 years of expertise in Machine Learning, Deep Learning, NLP algorithms, and predictive analytics using Python, TensorFlow, PyTorch, and Scikit-learn.\n\nEXPERIENCE\nMachine Learning Engineer - CogniCore AI (2023 - Present | 2.8 years)\n• Developed NLP and Machine Learning classification models in Python with Scikit-learn and TensorFlow.\n• Handled large SQL datasets, feature engineering with Pandas and NumPy.\n• Containerized inference models using Docker and evaluated cosine similarity metrics.\n\nSKILLS\n• Python, Machine Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Pandas, NumPy, Deep Learning, NLP, Docker\n\nEDUCATION\n• M.Tech in AI & Data Science - IIT Bombay (2021 - 2023)",
+      "created_at": "2026-08-14T11:37:14.362Z"
+    },
+    {
+      "id": "cand-7",
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@example.com",
+      "phone": "+91 97110 55443",
+      "education": "BCA (Bachelor of Computer Applications), Bangalore University",
+      "experience": 1,
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Bootstrap",
+        "Git"
+      ],
+      "resume_filename": "Siddharth_Rao_Resume.pdf",
+      "resume_text": "SIDDHARTH RAO\nEmail: siddharth.rao@example.com | Phone: +91 97110 55443 | Bangalore, India\n\nOBJECTIVE\nEntry-level Frontend Web Developer with 1 year of hands-on experience in HTML, CSS, JavaScript, React, and Bootstrap styling.\n\nEXPERIENCE\nJunior Web Developer Intern - WebSpark Studio (2024 | 1 year)\n• Designed landing pages using React, HTML5, CSS3, and Bootstrap.\n• Tracked code revisions using Git and GitHub.\n\nSKILLS\n• HTML, CSS, JavaScript, React, Bootstrap, Git\n\nEDUCATION\n• BCA - Bangalore University (2021 - 2024)",
+      "created_at": "2026-08-15T11:37:14.362Z"
+    },
+    {
+      "id": "cand-8",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@example.com",
+      "phone": "+91 98800 11223",
+      "education": "B.Tech in Computer Science, IIIT Hyderabad",
+      "experience": 4,
+      "skills": [
+        "Python",
+        "Flask",
+        "Django",
+        "SQL",
+        "PostgreSQL",
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "REST API",
+        "Redis"
+      ],
+      "resume_filename": "Sneha_Reddy_Resume.pdf",
+      "resume_text": "SNEHA REDDY\nEmail: sneha.reddy@example.com | Phone: +91 98800 11223 | Hyderabad, India\n\nSUMMARY\nSenior Python Backend Specialist with 4 years of experience building fault-tolerant distributed web architectures using Python, Flask, PostgreSQL, Docker, and AWS cloud.\n\nEXPERIENCE\nSenior Backend Engineer - ZenScale Cloud (2021 - Present | 4 years)\n• Engineered low-latency REST APIs in Python (Flask & Django) serving 2M+ requests/day.\n• Managed PostgreSQL and Redis clustering, automated continuous deployment in AWS with Docker & Kubernetes.\n• Enforced strict Git code review standards and unit testing.\n\nSKILLS\n• Python, Flask, Django, SQL, PostgreSQL, AWS, Docker, Kubernetes, Git, REST API, Redis\n\nEDUCATION\n• B.Tech in CSE - IIIT Hyderabad (2017 - 2021)",
+      "created_at": "2026-08-15T11:37:14.362Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-job-1-cand-1",
+      "job_id": "job-1",
+      "candidate_id": "cand-1",
+      "skill_score": 100,
+      "similarity_score": 34,
+      "experience_score": 100,
+      "final_score": 80.2,
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "Docker",
+        "REST API"
+      ],
+      "match_level": "Very Good Match",
+      "explanation": [
+        "Candidate matches 4 out of 4 required skills (100% skill score).",
+        "Candidate has 3.2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (34%).",
+        "Detected core competencies: Python, Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:37:14.365Z"
+    },
+    {
+      "id": "app-job-1-cand-2",
+      "job_id": "job-1",
+      "candidate_id": "cand-2",
+      "skill_score": 76.7,
+      "similarity_score": 27.3,
+      "experience_score": 100,
+      "final_score": 66.5,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [
+        "Flask"
+      ],
+      "preferred_matched_skills": [
+        "REST API"
+      ],
+      "match_level": "Fair Match",
+      "explanation": [
+        "Candidate matches 3 out of 4 required skills (76.7% skill score).",
+        "Candidate has 2.5 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (27.3%).",
+        "Detected core competencies: Python, SQL, Git.",
+        "Missing requirements: Flask."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:37:14.365Z"
+    },
+    {
+      "id": "app-job-1-cand-3",
+      "job_id": "job-1",
+      "candidate_id": "cand-3",
+      "skill_score": 100,
+      "similarity_score": 35.5,
+      "experience_score": 100,
+      "final_score": 80.7,
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "AWS",
+        "Docker"
+      ],
+      "match_level": "Very Good Match",
+      "explanation": [
+        "Candidate matches 4 out of 4 required skills (100% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (35.5%).",
+        "Detected core competencies: Python, Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:37:14.366Z"
+    },
+    {
+      "id": "app-job-1-cand-4",
+      "job_id": "job-1",
+      "candidate_id": "cand-4",
+      "skill_score": 51.7,
+      "similarity_score": 14.6,
+      "experience_score": 100,
+      "final_score": 50.2,
+      "matched_skills": [
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [
+        "Python",
+        "Flask"
+      ],
+      "preferred_matched_skills": [
+        "REST API"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 4 required skills (51.7% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (14.6%).",
+        "Detected core competencies: SQL, Git.",
+        "Missing requirements: Python, Flask."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.366Z"
+    },
+    {
+      "id": "app-job-1-cand-5",
+      "job_id": "job-1",
+      "candidate_id": "cand-5",
+      "skill_score": 28.3,
+      "similarity_score": 9.8,
+      "experience_score": 100,
+      "final_score": 37.1,
+      "matched_skills": [
+        "Git"
+      ],
+      "missing_skills": [
+        "Python",
+        "Flask",
+        "SQL"
+      ],
+      "preferred_matched_skills": [
+        "Docker",
+        "REST API"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 4 required skills (28.3% skill score).",
+        "Candidate has 3.5 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (9.8%).",
+        "Detected core competencies: Git.",
+        "Missing requirements: Python, Flask, SQL."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.367Z"
+    },
+    {
+      "id": "app-job-1-cand-6",
+      "job_id": "job-1",
+      "candidate_id": "cand-6",
+      "skill_score": 51.7,
+      "similarity_score": 12.6,
+      "experience_score": 100,
+      "final_score": 49.6,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Flask",
+        "Git"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 4 required skills (51.7% skill score).",
+        "Candidate has 2.8 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (12.6%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Flask, Git."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.367Z"
+    },
+    {
+      "id": "app-job-1-cand-7",
+      "job_id": "job-1",
+      "candidate_id": "cand-7",
+      "skill_score": 25,
+      "similarity_score": 5.7,
+      "experience_score": 50,
+      "final_score": 24.2,
+      "matched_skills": [
+        "Git"
+      ],
+      "missing_skills": [
+        "Python",
+        "Flask",
+        "SQL"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 4 required skills (25% skill score).",
+        "Candidate has 1 years of experience (below requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (5.7%).",
+        "Detected core competencies: Git.",
+        "Missing requirements: Python, Flask, SQL."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.368Z"
+    },
+    {
+      "id": "app-job-1-cand-8",
+      "job_id": "job-1",
+      "candidate_id": "cand-8",
+      "skill_score": 100,
+      "similarity_score": 39,
+      "experience_score": 100,
+      "final_score": 81.7,
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "AWS",
+        "Docker",
+        "REST API"
+      ],
+      "match_level": "Very Good Match",
+      "explanation": [
+        "Candidate matches 4 out of 4 required skills (100% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (39%).",
+        "Detected core competencies: Python, Flask, SQL, Git."
+      ],
+      "status": "Shortlisted",
+      "created_at": "2026-08-16T11:37:14.368Z"
+    },
+    {
+      "id": "app-job-2-cand-1",
+      "job_id": "job-2",
+      "candidate_id": "cand-1",
+      "skill_score": 21.7,
+      "similarity_score": 9.3,
+      "experience_score": 100,
+      "final_score": 33.6,
+      "matched_skills": [
+        "REST API"
+      ],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 5 required skills (21.7% skill score).",
+        "Candidate has 3.2 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (9.3%).",
+        "Detected core competencies: REST API.",
+        "Missing requirements: React, JavaScript, Node.js, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.369Z"
+    },
+    {
+      "id": "app-job-2-cand-2",
+      "job_id": "job-2",
+      "candidate_id": "cand-2",
+      "skill_score": 20,
+      "similarity_score": 9.1,
+      "experience_score": 83.3,
+      "final_score": 29.4,
+      "matched_skills": [
+        "REST API"
+      ],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 5 required skills (20% skill score).",
+        "Candidate has 2.5 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (9.1%).",
+        "Detected core competencies: REST API.",
+        "Missing requirements: React, JavaScript, Node.js, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.369Z"
+    },
+    {
+      "id": "app-job-2-cand-3",
+      "job_id": "job-2",
+      "candidate_id": "cand-3",
+      "skill_score": 1.7,
+      "similarity_score": 3.7,
+      "experience_score": 66.7,
+      "final_score": 15.3,
+      "matched_skills": [],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (1.7% skill score).",
+        "Candidate has 2 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (3.7%).",
+        "Missing requirements: React, JavaScript, Node.js, REST API, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.370Z"
+    },
+    {
+      "id": "app-job-2-cand-4",
+      "job_id": "job-2",
+      "candidate_id": "cand-4",
+      "skill_score": 20,
+      "similarity_score": 8.5,
+      "experience_score": 100,
+      "final_score": 32.5,
+      "matched_skills": [
+        "REST API"
+      ],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 5 required skills (20% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (8.5%).",
+        "Detected core competencies: REST API.",
+        "Missing requirements: React, JavaScript, Node.js, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.370Z"
+    },
+    {
+      "id": "app-job-2-cand-5",
+      "job_id": "job-2",
+      "candidate_id": "cand-5",
+      "skill_score": 100,
+      "similarity_score": 33.2,
+      "experience_score": 100,
+      "final_score": 80,
+      "matched_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "TypeScript",
+        "Docker",
+        "Tailwind CSS"
+      ],
+      "match_level": "Very Good Match",
+      "explanation": [
+        "Candidate matches 5 out of 5 required skills (100% skill score).",
+        "Candidate has 3.5 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (33.2%).",
+        "Detected core competencies: React, JavaScript, Node.js, REST API."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:37:14.371Z"
+    },
+    {
+      "id": "app-job-2-cand-6",
+      "job_id": "job-2",
+      "candidate_id": "cand-6",
+      "skill_score": 1.7,
+      "similarity_score": 1,
+      "experience_score": 93.3,
+      "final_score": 19.8,
+      "matched_skills": [],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (1.7% skill score).",
+        "Candidate has 2.8 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (1%).",
+        "Missing requirements: React, JavaScript, Node.js, REST API, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.371Z"
+    },
+    {
+      "id": "app-job-2-cand-7",
+      "job_id": "job-2",
+      "candidate_id": "cand-7",
+      "skill_score": 40,
+      "similarity_score": 14.5,
+      "experience_score": 33.3,
+      "final_score": 31,
+      "matched_skills": [
+        "React",
+        "JavaScript"
+      ],
+      "missing_skills": [
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (40% skill score).",
+        "Candidate has 1 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (14.5%).",
+        "Detected core competencies: React, JavaScript.",
+        "Missing requirements: Node.js, REST API, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.372Z"
+    },
+    {
+      "id": "app-job-2-cand-8",
+      "job_id": "job-2",
+      "candidate_id": "cand-8",
+      "skill_score": 21.7,
+      "similarity_score": 5.9,
+      "experience_score": 100,
+      "final_score": 32.6,
+      "matched_skills": [
+        "REST API"
+      ],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 5 required skills (21.7% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (5.9%).",
+        "Detected core competencies: REST API.",
+        "Missing requirements: React, JavaScript, Node.js, MongoDB."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.372Z"
+    },
+    {
+      "id": "app-job-3-cand-1",
+      "job_id": "job-3",
+      "candidate_id": "cand-1",
+      "skill_score": 41.3,
+      "similarity_score": 6.5,
+      "experience_score": 100,
+      "final_score": 42.6,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (41.3% skill score).",
+        "Candidate has 3.2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (6.5%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.373Z"
+    },
+    {
+      "id": "app-job-3-cand-2",
+      "job_id": "job-3",
+      "candidate_id": "cand-2",
+      "skill_score": 40,
+      "similarity_score": 5.7,
+      "experience_score": 100,
+      "final_score": 41.7,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (40% skill score).",
+        "Candidate has 2.5 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (5.7%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.373Z"
+    },
+    {
+      "id": "app-job-3-cand-3",
+      "job_id": "job-3",
+      "candidate_id": "cand-3",
+      "skill_score": 41.3,
+      "similarity_score": 10.1,
+      "experience_score": 100,
+      "final_score": 43.7,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (41.3% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (10.1%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.373Z"
+    },
+    {
+      "id": "app-job-3-cand-4",
+      "job_id": "job-3",
+      "candidate_id": "cand-4",
+      "skill_score": 20,
+      "similarity_score": 1.7,
+      "experience_score": 100,
+      "final_score": 30.5,
+      "matched_skills": [
+        "SQL"
+      ],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 5 required skills (20% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (1.7%).",
+        "Detected core competencies: SQL.",
+        "Missing requirements: Python, Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.374Z"
+    },
+    {
+      "id": "app-job-3-cand-5",
+      "job_id": "job-3",
+      "candidate_id": "cand-5",
+      "skill_score": 1.3,
+      "similarity_score": 2,
+      "experience_score": 100,
+      "final_score": 21.3,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (1.3% skill score).",
+        "Candidate has 3.5 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (2%).",
+        "Missing requirements: Python, Machine Learning, TensorFlow, Scikit-learn, SQL."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.374Z"
+    },
+    {
+      "id": "app-job-3-cand-6",
+      "job_id": "job-3",
+      "candidate_id": "cand-6",
+      "skill_score": 100,
+      "similarity_score": 56.4,
+      "experience_score": 100,
+      "final_score": 86.9,
+      "matched_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "Deep Learning",
+        "PyTorch",
+        "Docker",
+        "NLP"
+      ],
+      "match_level": "Very Good Match",
+      "explanation": [
+        "Candidate matches 5 out of 5 required skills (100% skill score).",
+        "Candidate has 2.8 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (56.4%).",
+        "Detected core competencies: Python, Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:37:14.375Z"
+    },
+    {
+      "id": "app-job-3-cand-7",
+      "job_id": "job-3",
+      "candidate_id": "cand-7",
+      "skill_score": 0,
+      "similarity_score": 0,
+      "experience_score": 50,
+      "final_score": 10,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (0% skill score).",
+        "Candidate has 1 years of experience (below requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0%).",
+        "Missing requirements: Python, Machine Learning, TensorFlow, Scikit-learn, SQL."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.375Z"
+    },
+    {
+      "id": "app-job-3-cand-8",
+      "job_id": "job-3",
+      "candidate_id": "cand-8",
+      "skill_score": 41.3,
+      "similarity_score": 7.6,
+      "experience_score": 100,
+      "final_score": 42.9,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (41.3% skill score).",
+        "Candidate has 4 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (7.6%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Rejected",
+      "created_at": "2026-08-16T11:37:14.376Z"
+    },
+    {
+      "id": "app-job-1-cand-1786880360403-84",
+      "job_id": "job-1",
+      "candidate_id": "cand-1786880360403-84",
+      "skill_score": 0,
+      "similarity_score": 0.9,
+      "experience_score": 100,
+      "final_score": 20.3,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 4 required skills (0% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0.9%).",
+        "Missing requirements: Python, Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:39:20.403Z"
+    },
+    {
+      "id": "app-job-2-cand-1786880360403-84",
+      "job_id": "job-2",
+      "candidate_id": "cand-1786880360403-84",
+      "skill_score": 0,
+      "similarity_score": 0,
+      "experience_score": 66.7,
+      "final_score": 13.3,
+      "matched_skills": [],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (0% skill score).",
+        "Candidate has 2 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0%).",
+        "Missing requirements: React, JavaScript, Node.js, REST API, MongoDB."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:39:20.404Z"
+    },
+    {
+      "id": "app-job-3-cand-1786880360403-84",
+      "job_id": "job-3",
+      "candidate_id": "cand-1786880360403-84",
+      "skill_score": 0,
+      "similarity_score": 0,
+      "experience_score": 100,
+      "final_score": 20,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (0% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0%).",
+        "Missing requirements: Python, Machine Learning, TensorFlow, Scikit-learn, SQL."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:39:20.404Z"
+    },
+    {
+      "id": "app-job-1-cand-1786880700445-641",
+      "job_id": "job-1",
+      "candidate_id": "cand-1786880700445-641",
+      "skill_score": 100,
+      "similarity_score": 28.6,
+      "experience_score": 100,
+      "final_score": 78.6,
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Good Match",
+      "explanation": [
+        "Candidate matches 4 out of 4 required skills (100% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (28.6%).",
+        "Detected core competencies: Python, Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:45:00.447Z"
+    },
+    {
+      "id": "app-job-2-cand-1786880700445-641",
+      "job_id": "job-2",
+      "candidate_id": "cand-1786880700445-641",
+      "skill_score": 1.7,
+      "similarity_score": 4.3,
+      "experience_score": 100,
+      "final_score": 22.1,
+      "matched_skills": [],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (1.7% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (4.3%).",
+        "Missing requirements: React, JavaScript, Node.js, REST API, MongoDB."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:45:00.448Z"
+    },
+    {
+      "id": "app-job-3-cand-1786880700445-641",
+      "job_id": "job-3",
+      "candidate_id": "cand-1786880700445-641",
+      "skill_score": 41.3,
+      "similarity_score": 8.1,
+      "experience_score": 100,
+      "final_score": 43.1,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [
+        "Docker"
+      ],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (41.3% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (8.1%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:45:00.448Z"
+    },
+    {
+      "id": "app-job-1-cand-1786880820299-972",
+      "job_id": "job-1",
+      "candidate_id": "cand-1786880820299-972",
+      "skill_score": 25,
+      "similarity_score": 7.7,
+      "experience_score": 75,
+      "final_score": 29.8,
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 1 out of 4 required skills (25% skill score).",
+        "Candidate has 1.5 years of experience (below requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (7.7%).",
+        "Detected core competencies: Python.",
+        "Missing requirements: Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:47:00.302Z"
+    },
+    {
+      "id": "app-job-2-cand-1786880820299-972",
+      "job_id": "job-2",
+      "candidate_id": "cand-1786880820299-972",
+      "skill_score": 60,
+      "similarity_score": 7,
+      "experience_score": 50,
+      "final_score": 42.1,
+      "matched_skills": [
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "missing_skills": [
+        "React",
+        "REST API"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 3 out of 5 required skills (60% skill score).",
+        "Candidate has 1.5 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (7%).",
+        "Detected core competencies: JavaScript, Node.js, MongoDB.",
+        "Missing requirements: React, REST API."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:47:00.303Z"
+    },
+    {
+      "id": "app-job-3-cand-1786880820299-972",
+      "job_id": "job-3",
+      "candidate_id": "cand-1786880820299-972",
+      "skill_score": 40,
+      "similarity_score": 19.4,
+      "experience_score": 75,
+      "final_score": 40.8,
+      "matched_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_skills": [
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (40% skill score).",
+        "Candidate has 1.5 years of experience (below requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (19.4%).",
+        "Detected core competencies: Python, Machine Learning.",
+        "Missing requirements: TensorFlow, Scikit-learn, SQL."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:47:00.304Z"
+    },
+    {
+      "id": "app-job-1-cand-1786881073479-617",
+      "job_id": "job-1",
+      "candidate_id": "cand-1786881073479-617",
+      "skill_score": 50,
+      "similarity_score": 14.1,
+      "experience_score": 100,
+      "final_score": 49.2,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Flask",
+        "Git"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 4 required skills (50% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (14.1%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Flask, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.481Z"
+    },
+    {
+      "id": "app-job-2-cand-1786881073479-617",
+      "job_id": "job-2",
+      "candidate_id": "cand-1786881073479-617",
+      "skill_score": 40,
+      "similarity_score": 21.2,
+      "experience_score": 100,
+      "final_score": 46.4,
+      "matched_skills": [
+        "React",
+        "Node.js"
+      ],
+      "missing_skills": [
+        "JavaScript",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (40% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (21.2%).",
+        "Detected core competencies: React, Node.js.",
+        "Missing requirements: JavaScript, REST API, MongoDB."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.482Z"
+    },
+    {
+      "id": "app-job-3-cand-1786881073479-617",
+      "job_id": "job-3",
+      "candidate_id": "cand-1786881073479-617",
+      "skill_score": 40,
+      "similarity_score": 4.5,
+      "experience_score": 100,
+      "final_score": 41.4,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 2 out of 5 required skills (40% skill score).",
+        "Candidate has 3 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (4.5%).",
+        "Detected core competencies: Python, SQL.",
+        "Missing requirements: Machine Learning, TensorFlow, Scikit-learn."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.482Z"
+    },
+    {
+      "id": "app-job-1-cand-1786881073490-966",
+      "job_id": "job-1",
+      "candidate_id": "cand-1786881073490-966",
+      "skill_score": 0,
+      "similarity_score": 0,
+      "experience_score": 100,
+      "final_score": 20,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Flask",
+        "SQL",
+        "Git"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 4 required skills (0% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0%).",
+        "Missing requirements: Python, Flask, SQL, Git."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.491Z"
+    },
+    {
+      "id": "app-job-2-cand-1786881073490-966",
+      "job_id": "job-2",
+      "candidate_id": "cand-1786881073490-966",
+      "skill_score": 0,
+      "similarity_score": 0,
+      "experience_score": 66.7,
+      "final_score": 13.3,
+      "matched_skills": [],
+      "missing_skills": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (0% skill score).",
+        "Candidate has 2 years of experience (below requirement of 3 yrs).",
+        "Resume text shows moderate contextual cosine similarity (0%).",
+        "Missing requirements: React, JavaScript, Node.js, REST API, MongoDB."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.491Z"
+    },
+    {
+      "id": "app-job-3-cand-1786881073490-966",
+      "job_id": "job-3",
+      "candidate_id": "cand-1786881073490-966",
+      "skill_score": 0,
+      "similarity_score": 3.1,
+      "experience_score": 100,
+      "final_score": 20.9,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_matched_skills": [],
+      "match_level": "Low Match",
+      "explanation": [
+        "Candidate matches 0 out of 5 required skills (0% skill score).",
+        "Candidate has 2 years of experience (meets/exceeds requirement of 2 yrs).",
+        "Resume text shows moderate contextual cosine similarity (3.1%).",
+        "Missing requirements: Python, Machine Learning, TensorFlow, Scikit-learn, SQL."
+      ],
+      "status": "Pending",
+      "created_at": "2026-08-16T11:51:13.491Z"
+    }
+  ]
+}
