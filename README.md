@@ -8,7 +8,9 @@ Built as an industry-standard, production-ready full-stack application and final
 
 About Me
 
-Name: Shreyanshi Updhyay
+Name: Shreyanshi Upadhyay
+
+
 I am a passionate computer science student interested in software development, artificial intelligence, and machine learning. I developed this projec to explore how NLP and AI techniques can be used to automate resume screening and candidate ranking. Through this project, I aimed to build a practical solution that reduces manual screening effort and helps recruiters identify suitable candidates more efficiently.
 
 ---
